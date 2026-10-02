@@ -12,10 +12,7 @@ main:
     url: /
 
   - title: "Research"
-    url: /researcg/    
-
-  - title: "Teaching"
-    url: /teaching/    
+    url: /research/    
     
   - title: "CV"
     url: /cv/

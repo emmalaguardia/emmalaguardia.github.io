@@ -50,14 +50,8 @@ Midwest Economy Blog, May 2023. [Link](https://www.chicagofed.org/publications/b
 
 Chicago Fed Insights, September 2021. [Link](https://www.chicagofed.org/publications/blogs/chicago-fed-insights/2021/used-battery-electric-vehicles)
 
+<!--
 ## Work in Progress
 
-### Long-Run Effects of Public Investments in Higher Education Access: Evidence from the Community College Expansion Period
 
-*with Riley Acton and Greg Niemesh*
-
-
-### Trends in Educational Assortative Mating over the Early 20th-Century United States
-
-*with Greg Niemesh*
-
+-->

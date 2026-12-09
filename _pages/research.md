@@ -50,8 +50,8 @@ Midwest Economy Blog, May 2023. [Link](https://www.chicagofed.org/publications/b
 
 Chicago Fed Insights, September 2021. [Link](https://www.chicagofed.org/publications/blogs/chicago-fed-insights/2021/used-battery-electric-vehicles)
 
-<!--
+
 ## Work in Progress
+### The Cost of Confusion: Last-Dollar Promise Programs and the Take-up of First-Dollar Student Aid 
 
-
--->
+*with Kelcie Ferrara-Gerson and Nathan Sotherland*

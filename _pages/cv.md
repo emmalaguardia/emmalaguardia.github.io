@@ -12,5 +12,5 @@ author_profile: true
 </iframe>
 
 <p>
-  <a href="/CV_10_2026.pdf" target="_blank">Download CV</a>
+  <a href="/CV_12_2026.pdf" target="_blank">Download CV</a>
 </p>

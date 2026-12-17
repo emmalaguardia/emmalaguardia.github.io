@@ -12,6 +12,8 @@ author_profile: true
 
 NBER Working Paper 34007. [Link](https://www.nber.org/papers/w34007)
 
+Forthcoming in *Food Policy.*
+
 
 
 ## Policy Briefs
